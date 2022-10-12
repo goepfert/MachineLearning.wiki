@@ -1,2 +1,4 @@
-1. [Introduction-to-Machine-Learning](https://github.com/goepfert/MachineLearning/wiki/Introduction-to-Machine-Learning)
-    1. [Perceptron](https://github.com/goepfert/MachineLearning/wiki/Perceptron)
+<details>
+  <summary><a href='https://github.com/goepfert/MachineLearning/wiki/Introduction-to-Machine-Learning'>Introduction to Machine Learning</a></summary>
+<a href='https://github.com/goepfert/MachineLearning/wiki/Perceptron'>Perceptron</a>
+</details>
