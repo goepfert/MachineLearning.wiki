@@ -12,7 +12,7 @@ Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/pe
 
 Basic function:
 1. Receive signals (or information)
-2. Integrate incoming signals. Determine whetaer or not the information should be passed along.
+2. Integrate incoming signals. Determine whether or not the information should be passed along.
 3. Communicate signal to target cells (e.g. other neurons)
 
 # Artificial neuron
