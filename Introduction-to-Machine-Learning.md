@@ -18,6 +18,6 @@ Basic function:
 # Artificial neuron
 It a mathematical model inspired by a biological neuron.
 
-Show image from [https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc]
+Show image from [https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc](https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc)
 
 
