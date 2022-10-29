@@ -6,7 +6,7 @@ Build Neural Network (NN) machinery in javascript that runs in the browser.
 * Get an idea what kind of applications or outcomes can be created
 
 # Biological Neuron
-Neuron is the primary component of the nervous system. The brain consists of billions of neurons. They are specialized for processing and transmission of cellualar signals.
+Neuron is the primary component of the nervous system. The brain consists of billions of neurons. They are specialized for processing and transmission of cellular signals.
 
 Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
 
