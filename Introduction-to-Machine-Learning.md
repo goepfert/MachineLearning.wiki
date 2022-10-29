@@ -32,5 +32,7 @@ Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/pe
 
 It's a binary classifier (2 possible output values) of continuous input values.
 
+## Example
+* [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
 
 
