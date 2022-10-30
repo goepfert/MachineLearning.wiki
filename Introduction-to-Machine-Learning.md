@@ -52,11 +52,12 @@ Bias: tunable shift or offset
 
 Decision boundery f = 0:
 
-<img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />
+<img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />,
 
 <img src="https://latex.codecogs.com/svg.image?x^1&space;=&space;-\frac{w_2}{w_1}&space;x^2&space;-&space;\frac{w_0}{w_1}&space;" title="https://latex.codecogs.com/svg.image?x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1} " />
 
 This is a linear equation within the parameter space.
+
 In general:
 * n-Dim Problem: Decision boundery is a hyperplane
 * Problem must be liner separable (give example where it's not)
