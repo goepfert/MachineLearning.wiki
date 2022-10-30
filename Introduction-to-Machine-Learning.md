@@ -40,6 +40,7 @@ Step 1: Multiply all input values with corresponding weight values and then add 
 
 ![equation](https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;)
 
+<img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
 Give remarks to Bias.
 
@@ -50,6 +51,8 @@ Apply activation function f (in case of perceptron a step function)
 ![equation](http://www.sciweavers.org/tex2img.php?eq=f%28%5Csum_%7Bi%3D0%7D%5E%7B2%7D%20w_%7Bi%7Dx%5E%7Bi%7D%29%20%3D%20%20%5Cbegin%7Bcases%7D1%20%26%20f%28w%2Cx%29%20%3E%3D%200%5C%5C-1%20%26%20sonst%5Cend%7Bcases%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 ![equation](https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;)
+
+<img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
