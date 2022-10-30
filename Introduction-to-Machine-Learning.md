@@ -38,7 +38,7 @@ Step 1: Multiply all input values with corresponding weight values and then add 
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
-Give remarks to i=0.
+Give remarks to i=0. Bias input is always activated, i.e. X^0 = 1.
 
 Step 2: 
 
@@ -46,11 +46,11 @@ Apply activation function _f_ (in case of perceptron a step function)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
-Geometric interpretations:
+### Geometric interpretations
 
-Bias: tunable shift or offset
+**Bias**: tunable shift or offset
 
-Decision boundery f = 0:
+**Decision boundery** f = 0:
 
 <img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />,
 
@@ -58,9 +58,22 @@ Decision boundery f = 0:
 
 This is a linear equation within the parameter space.
 
-In general:
-* n-Dim Problem: Decision boundery is a hyperplane
-* Problem must be liner separable (give example where it's not)
+In general (single layer perceptron):
+* n-Dim Problem: decision boundery is a hyperplane
+* Thus the problem must be linear separable (give example where it's not, i.e. where a single perceptron cannot classify)
+* Bias needed (see linear equation) but fits in smoothly into equations 
+
+Questions:
+* How to initialize weights?
+* And how does (supervised) learning work?
+* Are there any other kinds of activation functions?
+
+## Perceptron algorithm
+
+My first guess was that one should define some error function to be minimized (*) and then do differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable.
+
+(*) Find the minimum / optimum of the weights that in total do the _best _separation.
+
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
