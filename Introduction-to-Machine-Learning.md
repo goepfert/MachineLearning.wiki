@@ -32,7 +32,7 @@ Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/pe
 
 It's a binary classifier (2 possible output values) of continuous input values.
 
-[img]http://www.sciweavers.org/tex2img.php?eq=%5Csum_%7Bi%3D0%7D%5E%7B2%7D%20w_%7Bi%7Dx%5E%7Bi%7D%20%3D%20w_0x%5E0%20%2B%20w_1x%5E1%20%2B%20w_2x%5E2&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0[/img]
+![equation](http://www.sciweavers.org/tex2img.php?eq=%5Csum_%7Bi%3D0%7D%5E%7B2%7D%20w_%7Bi%7Dx%5E%7Bi%7D%20%3D%20w_0x%5E0%20%2B%20w_1x%5E1%20%2B%20w_2x%5E2&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
 
 
 ## Coding Example
