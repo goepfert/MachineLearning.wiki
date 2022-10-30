@@ -38,13 +38,28 @@ Step 1: Multiply all input values with corresponding weight values and then add 
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
-Give remarks to Bias.
+Give remarks to i=0.
 
 Step 2: 
 
-Apply activation function f (in case of perceptron a step function)
+Apply activation function _f_ (in case of perceptron a step function)
 
-<img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
+<img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
+
+Geometric interpretations:
+
+Bias: tunable shift or offset
+
+Decision boundery f = 0:
+
+<img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />
+
+<img src="https://latex.codecogs.com/svg.image?x^1&space;=&space;-\frac{w_2}{w_1}&space;x^2&space;-&space;\frac{w_0}{w_1}&space;" title="https://latex.codecogs.com/svg.image?x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1} " />
+
+This is a linear equation within the parameter space.
+In general:
+* n-Dim Problem: Decision boundery is a hyperplane
+* Problem must be liner separable (give example where it's not)
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
