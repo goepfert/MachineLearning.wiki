@@ -1,12 +1,12 @@
 # Goal
-Build Neural Network (NN) machinery in javascript that runs in the browser.
+Building a Neural Network (NN) machinery in javascript that runs in the browser.
 * Probably not very efficient, but that's not the goal
 * No general lib will be created
 * Build artificial NN that is inspired by the actual biological NN
 * Get an idea what kind of applications or outcomes can be created
 
 # Biological Neuron
-Neuron is the primary component of the nervous system. The brain consists of billions of neurons. They are specialized for processing and transmission of cellular signals.
+A neuron is the primary component of the nervous system. The brain consists of billions of interconnected neurons. They are specialized for processing and transmission of cellular signals (chemical or electrical).
 
 Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
 
@@ -20,7 +20,7 @@ An artificial neuron tries to mimic such basic function by algebra.
 # Artificial neuron
 It's a mathematical model inspired by a biological neuron.
 
-Show image from [https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc](https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc)
+:link: Show image from [https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc](https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc)
 
 * It is an elementary unit in an artificial neural network
 * One or more inputs are separately weighted
@@ -30,7 +30,7 @@ One way to model an artificial neuron is the so called [Perceptron](https://towa
 
 # Perceptron
 
-Show image _Perceptron_ from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
+:link: Show image _Perceptron_ from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
 
 It's a binary classifier (2 possible output values) of continuous input values.
 
