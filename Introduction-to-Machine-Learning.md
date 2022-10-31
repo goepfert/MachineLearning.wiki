@@ -41,14 +41,15 @@ Multiply all input values with corresponding weight values and then add to **cal
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
-:warning: Give remarks to i=0. Bias input is always activated, i.e. $x^0 = 1$.
+:warning: Give remarks to $i=0$. This Bias input is always activated, i.e. $x^0 = 1$.
 
-**Step 2:**
+**Step 2:**\
 Apply activation function _f_ (in case of perceptron it's a step function $\to$ binary output)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
-Note: Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of the the number of inputs and outputs and network topology (in this case, only one perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
+**Note:**\
+Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of the the number of inputs and outputs and network topology (in this case, only one perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
 
 ### Geometric interpretations
 
