@@ -80,7 +80,7 @@ My first guess was that one should define some error function to be minimized (*
 
 (*) Find the minimum / optimum of the weights that in total do the _best_ separation.
 
-But Rosenberg came up with an intuitive procedure for the training phase (see e.g. [Perceptron Algorithm, Cornell lecture](https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote03.html) or (Perceptron, wikipedia)[https://en.wikipedia.org/wiki/Perceptron]:
+But Rosenberg came up with an intuitive procedure for the training phase (see e.g. [Perceptron Algorithm, Cornell lecture](https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote03.html) or [Perceptron, wikipedia](https://en.wikipedia.org/wiki/Perceptron)):
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
 * Calculate Prediction or Guess (the output of a given input dataset) for each sample in training dataset.
