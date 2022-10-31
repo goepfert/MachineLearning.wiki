@@ -54,7 +54,7 @@ Note: Given a set of weights for each input connection the input variables are m
 
 **Bias**: A tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
 
-**Decision boundery** _f = 0_:
+**Decision boundery** $f = 0$:
 
 <img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />,
 
@@ -62,7 +62,7 @@ $w_0 + w_1x^1 + w_2x^2 = 0$
 
 $x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 
-This is a linear equation within the parameter space!
+This is a linear equation within the parameter space, $y=mx+n$!
 
 In general (for a single layer perceptron):
 * n-Dim Problem (i.e. n independent input variables): decision boundery is a hyperplane (dim = n-1)
@@ -91,7 +91,9 @@ Case 1 - correct guess
 
 Case 2 - wrong guess
 
+<img src="https://latex.codecogs.com/svg.image?(target&space;-&space;guess)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - guess) = \begin{cases} 1-0 = 1: \\ 0-1 = -1\end{cases} " />
 
+Update weights $w_i -> w_i + \delta w_i$
 
 
 
