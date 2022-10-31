@@ -78,33 +78,30 @@ Questions:
 
 My first guess was that one should define some error function to be minimized (*) and then do differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable.
 
-(*) Find the minimum / optimum of the weights that in total do the _best _separation.
+(*) Find the minimum / optimum of the weights that in total do the _best_ separation.
 
 But Rosenberg came up with an intuitive procedure for the training phase (see e.g. [Perceptron Algorithm](https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote03.html)):
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
-* Calculate Prediction or Guess (the output of a given input dataset)
-* Compare to Target $\to$ $(target - prediction)$
+* Calculate Prediction or Guess (the output of a given input dataset) for each sample in training dataset.
+* Compare to Target $\to$, the KPI is $(target - prediction)$
 
 **Case 1** - correct Prediction 
 * $(target - prediction) = 0$, nothing to do
 
 **Case 2** - wrong prediction 
 
-<img src="https://latex.codecogs.com/svg.image?(target&space;-&space;prediction)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - prediction) = \begin{cases} 1-0 = 1: \\ 0-1 = -1\end{cases} " />
+<img src="https://latex.codecogs.com/svg.image?(target&space;-&space;prediction)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - prediction) = \begin{cases} 1-0 = 1\\ 0-1 = -1\end{cases} " />
 
 Update weights $w_i \to w_i + \Delta w_i$, where
 
-$\Delta w_i = r * (target - prediction) x_i$.
+$\Delta w_i = r (target - prediction) x_i$.
 
 $r$ is called learning rate and should be selected small enough.
 
-Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges.
+Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges if the problem is linear seperable.
 
 Note: Even in case 1 (prediction is correct) one can update the weights since $\Delta w_i = 0$ :smirk:
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
-
-
-
