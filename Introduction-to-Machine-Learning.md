@@ -15,6 +15,8 @@ Basic function:
 2. Integrate incoming signals. Determine whether or not the information should be passed along.
 3. Communicate signal to target cells (e.g. other neurons)
 
+An artificial neuron tries to mimic such basic function by algebra.
+
 # Artificial neuron
 It's a mathematical model inspired by a biological neuron.
 
@@ -24,7 +26,7 @@ Show image from [https://towardsdatascience.com/the-concept-of-artificial-neuron
 * One or more inputs are separately weighted
 * Inputs are summed and passed through a nonlinear function to produce output
 
-One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a)introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. no equal contribution of each signal). He showed that it can actually **learn from data** and came up with a _supervised learning_ algorithm.
+One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a) introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. no equal contribution of each signal). He showed that it can actually **learn from data** and came up with a _supervised learning_ algorithm.
 
 # Perceptron
 
@@ -34,7 +36,7 @@ It's a binary classifier (2 possible output values) of continuous input values.
 
 ## 2D Example
 
-Step 1: Multiply all input values with corresponding weight values and then add to calculate the weighted sum.
+Step 1: Multiply all input values with corresponding weight values and then add to **calculate the weighted sum**.
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
@@ -48,7 +50,7 @@ Apply activation function _f_ (in case of perceptron a step function)
 
 ### Geometric interpretations
 
-**Bias**: tunable shift or offset
+**Bias**: tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
 
 **Decision boundery** f = 0:
 
