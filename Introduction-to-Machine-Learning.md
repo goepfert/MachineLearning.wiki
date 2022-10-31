@@ -87,7 +87,9 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 Case 1 - correct guess
 * (Target - Guess) = 0, nothing to do
 
-Case 2 - 
+Case 2 - wrong guess
+
+$a_2$
 
 
 
@@ -95,6 +97,5 @@ Case 2 -
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
 
-<img src="https://latex.codecogs.com/svg.image?\frac{a}{b}&space;" title="https://latex.codecogs.com/svg.image?\frac{a}{b} " />
 
 
