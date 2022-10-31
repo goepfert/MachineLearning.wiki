@@ -44,7 +44,7 @@ Multiply all input values with corresponding weight values and then add to **cal
 :warning: Give remarks to i=0. Bias input is always activated, i.e. $x^0 = 1$.
 
 **Step 2: **
-Apply activation function _f_ (in case of perceptron it's a step function :arrow_right: binary output)
+Apply activation function _f_ (in case of perceptron it's a step function $\to$ binary output)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
@@ -84,7 +84,7 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
 * Calculate Prediction
-* Compare to Target :arrow_right: (Target - Guess)
+* Compare to Target $\to$ (Target - Guess)
 
 Case 1 - correct guess
 * (Target - Guess) = 0, nothing to do
@@ -93,7 +93,7 @@ Case 2 - wrong guess
 
 <img src="https://latex.codecogs.com/svg.image?(target&space;-&space;guess)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - guess) = \begin{cases} 1-0 = 1: \\ 0-1 = -1\end{cases} " />
 
-Update weights $w_i -> w_i + \delta w_i$
+Update weights $w_i \to w_i + \delta w_i$
 
 
 
