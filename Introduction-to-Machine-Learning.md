@@ -56,10 +56,11 @@ Given a set of weights for each input connection the input variables are mapped 
 **Bias**:\
 A tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
 
-**Decision boundery** $f = 0$:\
+**Decision boundery** $f = 0$:
+\
 
-$w_0 + w_1x^1 + w_2x^2 = 0$,\
-
+$w_0 + w_1x^1 + w_2x^2 = 0$,
+\
 $x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 
 This is a linear equation within the parameter space, $y=mx+n$!
