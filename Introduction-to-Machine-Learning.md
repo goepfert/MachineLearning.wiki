@@ -39,7 +39,7 @@ It's a binary classifier (2 possible output values) of continuous input values.
 **Step 1:** 
 Multiply all input values with corresponding weight values and then add to **calculate the weighted sum**.
 
-$sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2$
+$Sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2$
 
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
