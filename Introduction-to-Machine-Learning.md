@@ -105,3 +105,15 @@ Note: Even in case 1 (prediction is correct) one can update the weights since $\
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
+
+
+# Multilayer Perceptron
+
+Single Perceptron example was very simple. 
+
+* It can only be successfully applied to a linear seperable problem. Most interesting problems are not.
+* The output was binary but what if I want any kind of output (float)?
+* (At least for me) The learning procedure makes some sense but it's falling out of the sky.
+
+
+
