@@ -83,17 +83,19 @@ My first guess was that one should define some error function to be minimized (*
 But Rosenberg came up with an intuitive procedure for the training phase (see e.g. [Perceptron Algorithm](https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote03.html)):
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
-* Calculate Prediction
-* Compare to Target $\to$ (Target - Guess)
+* Calculate Prediction or Guess (the output of a given input dataset)
+* Compare to Target $\to$ (Target - Prediction)
 
-Case 1 - correct guess
-* (Target - Guess) = 0, nothing to do
+**Case 1** - correct Prediction 
+* (Target - Prediction) = 0, nothing to do
 
-Case 2 - wrong guess
+**Case 2** - wrong prediction 
 
-<img src="https://latex.codecogs.com/svg.image?(target&space;-&space;guess)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - guess) = \begin{cases} 1-0 = 1: \\ 0-1 = -1\end{cases} " />
+<img src="https://latex.codecogs.com/svg.image?(target&space;-&space;prediction)&space;=&space;\begin{cases}&space;1-0&space;=&space;1:&space;\\&space;0-1&space;=&space;-1\end{cases}&space;" title="https://latex.codecogs.com/svg.image?(target - prediction) = \begin{cases} 1-0 = 1: \\ 0-1 = -1\end{cases} " />
 
-Update weights $w_i \to w_i + \delta w_i$
+Update weights $w_i \to w_i + \Delta w_i$, where
+
+$\Delat w_i = r * (target - prediction) X_i$
 
 
 
