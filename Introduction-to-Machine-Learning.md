@@ -99,6 +99,9 @@ $\Delta w_i = r * (target - prediction) x_i$.
 
 $r$ is called learning rate and should be selected small enough.
 
+Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges.
+
+Note: Even in case 1 (prediction is correct) one can update the weights since $\Delta w_i = 0$ :smirk:
 
 ## Coding Example
 * [perceptron](https://github.com/goepfert/MachineLearning/tree/master/perceptron)
