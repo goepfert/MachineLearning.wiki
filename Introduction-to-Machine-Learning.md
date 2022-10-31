@@ -84,10 +84,10 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
 * Calculate Prediction or Guess (the output of a given input dataset)
-* Compare to Target $\to$ (Target - Prediction)
+* Compare to Target $\to$ $(target - prediction)$
 
 **Case 1** - correct Prediction 
-* (Target - Prediction) = 0, nothing to do
+* $(target - prediction) = 0$, nothing to do
 
 **Case 2** - wrong prediction 
 
@@ -95,9 +95,9 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 
 Update weights $w_i \to w_i + \Delta w_i$, where
 
-$\Delat w_i = r * (target - prediction) X_i$
+$\Delta w_i = r * (target - prediction) x_i$.
 
-
+$r$ is called learning rate and should be selected small enough.
 
 
 ## Coding Example
