@@ -39,12 +39,9 @@ It's a binary classifier (2 possible output values) of continuous input values.
 **Step 1:** 
 Multiply all input values with corresponding weight values and then add to **calculate the weighted sum**.
 
-$\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2$
-
-
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
-:warning: Give remarks to i=0. Bias input is always activated, i.e. X^0 = 1.
+:warning: Give remarks to i=0. Bias input is always activated, i.e. $x^0 = 1$.
 
 **Step 2: **
 Apply activation function _f_ (in case of perceptron it's a step function :arrow_right: binary output)
@@ -63,7 +60,7 @@ Note: Given a set of weights for each input connection the input variables are m
 
 $w_0 + w_1x^1 + w_2x^2 = 0$
 
-<img src="https://latex.codecogs.com/svg.image?x^1&space;=&space;-\frac{w_2}{w_1}&space;x^2&space;-&space;\frac{w_0}{w_1}&space;" title="https://latex.codecogs.com/svg.image?x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1} " />
+$x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 
 This is a linear equation within the parameter space!
 
