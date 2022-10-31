@@ -48,18 +48,17 @@ Apply activation function _f_ (in case of perceptron it's a step function $\to$ 
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
-**Note:**\\
-Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of the the number of inputs and outputs and network topology (in this case, only one perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
+**Note:**\
+Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of a certain number of inputs and outputs and a network topology (in this case, only one perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
 
 ### Geometric interpretations
 
-**Bias**: A tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
+**Bias**:\
+A tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
 
-**Decision boundery** $f = 0$:
+**Decision boundery** $f = 0$:\
 
-<img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />,
-
-$w_0 + w_1x^1 + w_2x^2 = 0$
+$w_0 + w_1x^1 + w_2x^2 = 0$,\
 
 $x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 
