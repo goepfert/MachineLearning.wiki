@@ -8,7 +8,7 @@ Building a Neural Network (NN) machinery in javascript that runs in the browser.
 # Biological Neuron
 A neuron is the primary component of the nervous system. The brain consists of billions of interconnected neurons. They are specialized for processing and transmission of cellular signals (chemical or electrical).
 
-Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
+:link: Show image from [https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron](https://www.simplilearn.com/tutorials/deep-learning-tutorial/perceptron)
 
 Basic function:
 1. Receive signals (or information)
@@ -26,7 +26,7 @@ It's a mathematical model inspired by a biological neuron.
 * One or more inputs are separately weighted
 * Inputs are summed and passed through a nonlinear function to produce output
 
-One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a) introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. no equal contribution of each signal). He showed that it can actually **learn from data** and came up with a _supervised learning_ algorithm.
+One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a) introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. no equal contribution of each signal). He showed that it can actually **learn from data** and came up with a **supervised learning** algorithm.
 
 # Perceptron
 
@@ -36,14 +36,14 @@ It's a binary classifier (2 possible output values) of continuous input values.
 
 ## 2D Example
 
-**Step 1:** 
+**Step 1:**\
 Multiply all input values with corresponding weight values and then add to **calculate the weighted sum**.
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
 :warning: Give remarks to i=0. Bias input is always activated, i.e. $x^0 = 1$.
 
-**Step 2: **
+**Step 2:**
 Apply activation function _f_ (in case of perceptron it's a step function $\to$ binary output)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
