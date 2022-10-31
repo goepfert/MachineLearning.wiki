@@ -58,6 +58,8 @@ Note: Given a set of weights for each input connection the input variables are m
 
 <img src="https://latex.codecogs.com/svg.image?w_0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;=&space;0" title="https://latex.codecogs.com/svg.image?w_0 + w_1x^1 + w_2x^2 = 0" />,
 
+$w_0 + w_1x^1 + w_2x^2 = 0$
+
 <img src="https://latex.codecogs.com/svg.image?x^1&space;=&space;-\frac{w_2}{w_1}&space;x^2&space;-&space;\frac{w_0}{w_1}&space;" title="https://latex.codecogs.com/svg.image?x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1} " />
 
 This is a linear equation within the parameter space!
@@ -89,7 +91,7 @@ Case 1 - correct guess
 
 Case 2 - wrong guess
 
-$a_2$
+
 
 
 
