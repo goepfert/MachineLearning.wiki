@@ -3,3 +3,6 @@
 * [A Brief History of Neural Nets and Deep Learning](https://www.skynettoday.com/overviews/neural-net-history)
 * Coding Train's [Session 4 of "Intelligence and Learning"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Y7MdSCaIfsxc561QI0U0Tb)
 * [Perceptron](https://en.wikipedia.org/wiki/Perceptron) in Wikipedia
+
+## Misc
+* [Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
