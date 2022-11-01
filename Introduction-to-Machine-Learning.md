@@ -95,7 +95,7 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 
 Update weights $w_i \to w_i + \Delta w_i$, where
 
-$\Delta w_i = r (target - prediction) x_i$.
+$\Delta w_i = r (target - prediction) x^i$.
 
 $r$ is called learning rate and should be selected small enough.
 
@@ -112,8 +112,13 @@ Note: Even in case 1 (prediction is correct) one can update the weights since $\
 Single Perceptron example was very simple. 
 
 * It can only be successfully applied to a linear seperable problem. Most interesting problems are not.
-* The output was binary but what if I want any kind of output (float)?
+* The output was binary but what if I want any kind of output (e.g. float)?
 * (At least for me) The learning procedure makes some sense but it's falling out of the sky.
+
+| A && B | False | True  |
+| :----- |:-----:| :----:|
+| False  | T     | F     |
+| True   | F     | T     |
 
 
 
