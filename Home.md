@@ -5,4 +5,5 @@
 * [Perceptron](https://en.wikipedia.org/wiki/Perceptron) in Wikipedia
 
 ## Misc
+* [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Complete list of github markdown emoji markup](https://gist.github.com/rxaviers/7360908)
