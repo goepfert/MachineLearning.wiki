@@ -120,7 +120,7 @@ Single Perceptron example was very simple.
 | **False** | F     | F     |
 | **True**  | F     | T     |
 
-| A || B    | False | True  |
+| A \|\| B    | False | True  |
 | :-----:   |:-----:| :----:|
 | **False** | F     | T     |
 | **True**  | T     | T     |
