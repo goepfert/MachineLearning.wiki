@@ -136,7 +136,7 @@ False and True cannot be separated by a single line 😢. Single Perceptron cann
 
 But what about a combination like this:
 
-![xor](./assets/xor.drawio.svg)
+![xor](assets/xor.drawio.svg)
 
 
 
