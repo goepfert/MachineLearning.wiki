@@ -132,3 +132,12 @@ AND and OR operator are linear seperable and can be emualated by a Perceptron. W
 | **False** | F     | T     |
 | **True**  | T     | F     |
 
+False and True cannot be separated by a single line 😢. Single Perceptron cannot even solve basic operation ...
+
+But what about a combination like this:
+
+![xor](./assets/xor.drawio.svg)
+
+
+
+
