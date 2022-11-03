@@ -138,7 +138,15 @@ But what about a combination like this:
 
 ![xor](https://github.com/goepfert/MachineLearning/blob/master/assets/xor.drawio.svg)
 
-A combination of multiple Perceptron can solve also non-linear seperable problems!
+A combination of multiple Perceptron can solve also non-linear seperable problems! But before we need to prepare some little things.
+
+Fully connected NN with one hidden layer
+Weighted sum (idea of normalization)
+Representation of node and data?
+Matrix algebra example (2 inputs, 2 hidden, 1 output).
+
+Create matrix lib + jtest
+
 
 
 
