@@ -142,16 +142,19 @@ A combination of multiple Perceptron can solve also non-linear seperable problem
 
 ## Matrix representation
 
+Example of a fully connected network with one hidden layer (output omitted).
+
 ![neural_net_1](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_1.drawio.svg)
 
-Inputs of hidden layer $h$ can be written:
+Inputs of layers are commonly written in matrix algebra, thus the hidden layer $h$ can be written as:
 
 <img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}w_{11}&space;&&space;w_{21}&space;\\&space;w_{12}&space;&&space;w_{22}&space;\\&space;w_{13}&space;&&space;w_{23}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1 \\h_2 \\h_3\end{pmatrix}= \begin{pmatrix}w_{11} & w_{21} \\ w_{12} & w_{22} \\ w_{13} & w_{23}\end{pmatrix} \begin{pmatrix}x_1 \\x_2\end{pmatrix} " />
 
-Fully connected NN with one hidden layer
-Weighted sum (idea of normalization)
-Representation of node and data?
-Matrix algebra example (2 inputs, 2 hidden, 1 output).
+Which gives e.g.:
+
+$h_1 = w_{11} x_1 + w_{21} x_2$
+
+
 
 Create matrix lib + jtest
 
