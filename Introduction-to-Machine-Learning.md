@@ -54,7 +54,7 @@ Given a set of weights for each input connection the input variables are mapped 
 ### Geometric interpretations
 
 **Bias**:\
-A tunable shift or offset. See e.g. this explaination on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
+A tunable shift or offset. See e.g. this explanation on [stackoverflow](https://stackoverflow.com/questions/2480650/what-is-the-role-of-the-bias-in-neural-networks)
 
 **Decision boundery** $f = 0$:
 
@@ -99,7 +99,7 @@ $\Delta w_i = r (target - prediction) x^i$.
 
 $r$ is called learning rate and should be selected small enough.
 
-Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges if the problem is linear seperable.
+Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges if the problem is linear separable.
 
 Note: Even in case 1 (prediction is correct) one can update the weights since $\Delta w_i = 0$ :smirk:
 
@@ -111,9 +111,9 @@ Note: Even in case 1 (prediction is correct) one can update the weights since $\
 
 Single Perceptron example was very simple. 
 
-* The output was binary but what if I want any kind of output (e.g. float)?
+* The output was binary, but what if I want any kind of output (e.g. float)?
 * (At least for me) The learning procedure makes some sense but it's falling out of the sky.
-* It can only be successfully applied to a linear seperable problem. Most interesting problems are not.
+* It can only be successfully applied to a linear separable problem. Most interesting problems are not.
 
 | A && B    | False | True  |
 | :-----:   |:-----:| :----:|
@@ -125,7 +125,7 @@ Single Perceptron example was very simple.
 | **False** | F     | T     |
 | **True**  | T     | T     |
 
-AND and OR operator are linear seperable and can be emualated by a Perceptron. What about XOR (exclusive OR)?
+AND and OR operator are linear separable and can be emulated by a Perceptron. What about XOR (exclusive OR)?
 
 | A ^ B     | False | True  |
 | :-----:   |:-----:| :----:|
@@ -138,7 +138,7 @@ But what about a combination like this:
 
 ![xor](https://github.com/goepfert/MachineLearning/blob/master/assets/xor.drawio.svg)
 
-A combination of multiple Perceptron can solve also non-linear seperable problems! But before we need to prepare some little things.
+A combination of multiple Perceptron can solve also non-linear separable problems! But before we need to prepare some little things.
 
 ## Matrix representation
 
@@ -152,11 +152,23 @@ Inputs of layers are commonly written in matrix algebra, thus the hidden layer $
 
 Which gives e.g.:
 
-$h_1 = w_{11} x_1 + w_{21} x_2$
+$h_1 = w_{11} x_1 + w_{21} x_2$.
 
+Even with activation functions, that acts e.g. on $h_1$ for being a proper output of the hidden layer, feeding forward of signals from layer to layer boils down to simple matrix multiplications. You just need to get your head around of using the right notation of indices. But if the implementation is right, you don't need to worry about it.
 
-
-Create matrix lib + jtest
+Notes:
+* The input layer is also written as network nodes, but they don't have an activation function.
+* If the network architecture is defined (e.g. number of hidden layers, number of nodes in those layer, kind of activation function etc.) the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task.
+* Bias nodes can be easily added and in most drawings/representation omitted. (Usually they get the index $0$)
+* Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
+* Even in this very simple example you have a lot of choices to make:
+   * Number of hidden layers
+   * Number of nodes in those layer
+   * Kind of activation function
+   * Normalization technique
+   * What is a good, clever or is there even an optimal way to initialize the weights?
+   * Connect all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. 
+   * And many more to come! 😃
 
 
 
