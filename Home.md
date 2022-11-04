@@ -3,6 +3,7 @@
 * [A Brief History of Neural Nets and Deep Learning](https://www.skynettoday.com/overviews/neural-net-history)
 * Coding Train's [Session 4 of "Intelligence and Learning"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Y7MdSCaIfsxc561QI0U0Tb)
 * [Perceptron](https://en.wikipedia.org/wiki/Perceptron) in Wikipedia
+* ❤️ [3Blue1Brown Playlist on Neural Networks](https://www.3blue1brown.com/topics/neural-networks)
 
 ## Misc
 * [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
