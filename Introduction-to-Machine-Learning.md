@@ -158,16 +158,15 @@ Even with activation functions, that acts e.g. on $h_1$ for being a proper outpu
 
 Notes:
 * The input layer is also written as network nodes, but they don't have an activation function.
-* If the network architecture is defined (e.g. number of hidden layers, number of nodes in those layer, kind of activation function etc.) the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task.
-* Bias nodes can be easily added and in most drawings/representation omitted. (Usually they get the index $0$)
+* If the network architecture is defined the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task. You can think of it like an n-dimensional (n: number of weights) optimization problem.
+* Bias nodes can be easily added and in most drawings/representation omitted. (Usually they get the index $0$) In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
-* Even in this very simple example you have a lot of choices to make:
-   * Number of hidden layers
-   * Number of nodes in those layer
+* Even in this very simple example you already have a lot of pre-choices to make:
+   * Number of hidden layers and number of nodes in those layer $/to$ keep it simple, but not simpler
    * Kind of activation function
    * Normalization technique
    * What is a good, clever or is there even an optimal way to initialize the weights?
-   * Connect all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. 
+   * Connecting all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. Think about the inputs are (flattend) pixel grayscale values or bitmaps of an image.
    * And many more to come! 😃
 
 
