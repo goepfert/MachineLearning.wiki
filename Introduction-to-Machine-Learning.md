@@ -44,12 +44,12 @@ Multiply all input values with corresponding weight values and then add to **cal
 :warning: Give remarks to $i=0$. This Bias input is always activated, i.e. $x^0 = 1$.
 
 **Step 2:**\
-Apply activation function _f_ (in case of perceptron it's a step function $\to$ binary output)
+Apply activation function _f_ (in case of Perceptron it's a step function $\to$ binary output)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
 **Note:**\
-Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of a certain number of inputs and outputs and a network topology (in this case, only one perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
+Given a set of weights for each input connection the input variables are mapped to one (binary) output value. And that's either 1 or -1, but in principle it can be any two different numbers. This can be used for classifying input data. Adjusting the weights in some procedure to match some theory is the learning process. In this case the learning process is _supervised_ since we train it with known data. After learning has finished, the network consists of a certain number of inputs and outputs and a network topology (in this case, only one Perceptron) together with their adjusted knobs or dials (the weights). The rest is algebra.
 
 ### Geometric interpretations
 
@@ -64,9 +64,9 @@ $x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 
 This is a linear equation within the parameter space, $y=mx+n$!
 
-In general (for a single layer perceptron):
+In general (for a single layer Perceptron):
 * n-Dim Problem (i.e. n independent input variables): decision boundery is a hyperplane (dim = n-1)
-* Thus the problem must be linear separable (give/draw example where it's not, i.e. where a single perceptron cannot classify, e.g. XOR problem)
+* Thus the problem must be linear separable (give/draw example where it's not, i.e. where a single Perceptron cannot classify, e.g. XOR problem)
 * Bias needed (see linear equation) but fits in smoothly into equations 
 
 Questions:
@@ -169,7 +169,6 @@ Notes:
    * What is a good, clever or is there even an optimal way to initialize the weights?
    * Connecting all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. Think about the inputs are (flattend) pixel grayscale values or bitmaps of an image.
    * And many more to come! 😃.
-* How many parameters does e.g. this network have?
 
 
 
