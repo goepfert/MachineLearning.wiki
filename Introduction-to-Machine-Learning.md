@@ -140,6 +140,27 @@ But what about a combination like this:
 
 A combination of multiple Perceptron can solve also non-linear seperable problems! But before we need to prepare some little things.
 
+## Matrix representation
+
+![neural_net_1](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_1.drawio.svg)
+
+Inputs of hidden layer $h$ can be written:
+
+$\begin{pmatrix}
+h_1 \\
+h_2 \\
+h_3
+\end{pmatrix}
+= \begin{pmatrix}
+w_{11} & w_{21} \\ w_{12} & w_{22} \\ w_{13} & w_{23}
+\end{pmatrix} 
+\begin{pmatrix}
+x_1 \\
+x_2
+\end{pmatrix} $
+
+
+
 Fully connected NN with one hidden layer
 Weighted sum (idea of normalization)
 Representation of node and data?
