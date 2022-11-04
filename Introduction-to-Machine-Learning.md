@@ -157,9 +157,11 @@ $h_1 = w_{11} x_1 + w_{21} x_2$ and so on.
 
 Even with activation functions, that acts e.g. on $h_1$ for being a proper output of the hidden layer, feeding forward of signals from layer to layer boils down to simple matrix multiplications. You just need to get your head around of using the right notation of indices. But if the implementation is right, you don't need to worry about it.
 
-Bias nodes, one for each layer, can be easily added and in most drawings/representation omitted. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
+A bias node, one for each layer, can be easily added and in most drawings/representation omitted. They are always activated and thus there is no need that they have inputs. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
 
-For completness the matrix algebra including bias look like this
+For completness network and the matrix algebra including bias look like this
+
+![neural_net_2](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_2.drawio.svg)
 
 <img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1}&space;&&space;w_{11}&space;&&space;w_{12}\\b_{2}&space;&&space;w_{21}&space;&&space;w_{22}\\b_{3}&space;&&space;w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0&space;=&space;1\\x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1} & w_{11}&space;&&space;w_{12}\\b_{2} & w_{21}&space;&&space;w_{22}\\b_{3} & w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0 = 1\\x_1&space;\\x_2\end{pmatrix}&space;" />
 
