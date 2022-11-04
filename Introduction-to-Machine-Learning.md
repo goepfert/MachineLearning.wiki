@@ -146,20 +146,7 @@ A combination of multiple Perceptron can solve also non-linear seperable problem
 
 Inputs of hidden layer $h$ can be written:
 
-[$$\begin{pmatrix}
-h_1 \\
-h_2 \\
-h_3
-\end{pmatrix}
-= \begin{pmatrix}
-w_{11} & w_{21} \\ w_{12} & w_{22} \\ w_{13} & w_{23}
-\end{pmatrix} 
-\begin{pmatrix}
-x_1 \\
-x_2
-\end{pmatrix}$$](https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}w_{11}&space;&&space;w_{21}&space;\\&space;w_{12}&space;&&space;w_{22}&space;\\&space;w_{13}&space;&&space;w_{23}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;)
-
-
+<img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}w_{11}&space;&&space;w_{21}&space;\\&space;w_{12}&space;&&space;w_{22}&space;\\&space;w_{13}&space;&&space;w_{23}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1 \\h_2 \\h_3\end{pmatrix}= \begin{pmatrix}w_{11} & w_{21} \\ w_{12} & w_{22} \\ w_{13} & w_{23}\end{pmatrix} \begin{pmatrix}x_1 \\x_2\end{pmatrix} " />
 
 Fully connected NN with one hidden layer
 Weighted sum (idea of normalization)
