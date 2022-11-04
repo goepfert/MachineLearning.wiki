@@ -163,11 +163,15 @@ Notes:
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
 * Even in this very simple example you already have a lot of pre-choices to make:
    * Number of hidden layers and number of nodes in those layer $/to$ keep it simple, but not simpler
+      * e.g. input: 28x28 grascale image, output: 0-9, 2 hidden layers with 16 nodes each -> 13002 weights (28*28 = 784, 748*16 + 16*16 + 16*10 weights,  
+16 + 16 + 10 biases $\to$ 13002) 
    * Kind of activation function
    * Normalization technique
    * What is a good, clever or is there even an optimal way to initialize the weights?
    * Connecting all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. Think about the inputs are (flattend) pixel grayscale values or bitmaps of an image.
-   * And many more to come! 😃
+   * And many more to come! 😃.
+* How many parameters does e.g. this network have?
+
 
 
 
