@@ -148,7 +148,7 @@ Example of a fully connected network with one hidden layer (output omitted).
 
 Inputs of layers are commonly written in matrix algebra, thus the hidden layer $h$ can be written as:
 
-<img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}w_{11}&space;&&space;w_{21}&space;\\&space;w_{12}&space;&&space;w_{22}&space;\\&space;w_{13}&space;&&space;w_{23}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1 \\h_2 \\h_3\end{pmatrix}= \begin{pmatrix}w_{11} & w_{21} \\ w_{12} & w_{22} \\ w_{13} & w_{23}\end{pmatrix} \begin{pmatrix}x_1 \\x_2\end{pmatrix} " />
+<img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}w_{11}&space;&&space;w_{12}&space;\\&space;w_{21}&space;&&space;w_{22}&space;\\&space;w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1 \\h_2 \\h_3\end{pmatrix}= \begin{pmatrix}w_{11} & w_{12} \\ w_{21} & w_{22} \\ w_{31} & w_{32}\end{pmatrix} \begin{pmatrix}x_1 \\x_2\end{pmatrix} " />
 
 Which gives e.g.:
 
