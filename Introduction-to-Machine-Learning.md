@@ -65,8 +65,8 @@ $x^1 = -\frac{w_2}{w_1} x^2 - \frac{w_0}{w_1}$
 This is a linear equation within the parameter space, $y=mx+n$!
 
 In general (for a single layer Perceptron):
-* n-Dim Problem (i.e. n independent input variables): decision boundery is a hyperplane (dim = n-1)
-* Thus the problem must be linear separable (give/draw example where it's not, i.e. where a single Perceptron cannot classify, e.g. XOR problem)
+* n-dim Problem (i.e. n independent input variables): decision boundery is a hyperplane (dim = n-1)
+* Thus the problem must be linear separable (give/draw example where it's not, i.e. where a single Perceptron cannot classify, e.g. XOR problem, which we will talk about later)
 * Bias needed (see linear equation) but fits in smoothly into equations 
 
 Questions:
@@ -140,6 +140,7 @@ But what about a combination like this:
 
 A combination of multiple Perceptron can solve also non-linear separable problems! But before we need to prepare some little things.
 
+
 ## Matrix representation
 
 Example of a fully connected network with one hidden layer (output omitted).
@@ -152,14 +153,23 @@ Inputs of layers are commonly written in matrix algebra, thus the hidden layer $
 
 Which gives e.g.:
 
-$h_1 = w_{11} x_1 + w_{21} x_2$.
+$h_1 = w_{11} x_1 + w_{21} x_2$ and so on.
 
 Even with activation functions, that acts e.g. on $h_1$ for being a proper output of the hidden layer, feeding forward of signals from layer to layer boils down to simple matrix multiplications. You just need to get your head around of using the right notation of indices. But if the implementation is right, you don't need to worry about it.
 
-Notes:
+Bias nodes, one for each layer, can be easily added and in most drawings/representation omitted. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
+
+For completness the matrix algebra including bias look like this
+
+<img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1}&space;&&space;w_{11}&space;&&space;w_{12}\\b_{2}&space;&&space;w_{21}&space;&&space;w_{22}\\b_{3}&space;&&space;w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0&space;=&space;1\\x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1} & w_{11}&space;&&space;w_{12}\\b_{2} & w_{21}&space;&&space;w_{22}\\b_{3} & w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0 = 1\\x_1&space;\\x_2\end{pmatrix}&space;" />
+
+Which gives e.g.:
+
+$h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on.
+
+**Notes:**\
 * The input layer is also written as network nodes, but they don't have an activation function.
 * If the network architecture is defined the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task. You can think of it like an n-dimensional (n: number of weights) optimization problem.
-* Bias nodes can be easily added and in most drawings/representation omitted. (Usually they get the index $0$) In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
 * Even in this very simple example you already have a lot of pre-choices to make:
    * Number of hidden layers and number of nodes in those layer $/to$ keep it simple, but not simpler
