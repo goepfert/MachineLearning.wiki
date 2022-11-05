@@ -159,7 +159,7 @@ Even with activation functions, that acts e.g. on $h_1$ for being a proper outpu
 
 A bias node, one for each layer, can be easily added and in most drawings/representation omitted. They are always activated and thus there is no need that they have inputs. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
 
-For completness network and the matrix algebra including bias look like this
+For completness the network and the matrix algebra including bias look like this
 
 ![neural_net_2](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_2.drawio.svg)
 
@@ -174,7 +174,7 @@ $h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on.
 * If the network architecture is defined the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task. You can think of it like an n-dimensional (n: number of weights) optimization problem.
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
 * Even in this very simple example you already have a lot of pre-choices to make:
-   * Number of hidden layers and number of nodes in those layer $/to$ keep it simple, but not simpler
+   * Number of hidden layers and number of nodes in those layer $\to$ keep it simple, but not simpler
       * e.g. input: 28 x 28 grascale image, output: 0-9, 2 hidden layers with 16 nodes each -> 13002 weights (28 x 28 = 784, 748 x 16 + 16 x 16 + 16 x 10 weights, 16 + 16 + 10 biases)
    * Kind of activation function
    * Normalization technique
