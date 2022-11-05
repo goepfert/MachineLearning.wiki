@@ -183,6 +183,25 @@ $h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on.
    * And many more to come! 😃.
 
 
+## Activation function
+
+Why do we need an non-linear activation function at all?
+
+* To project values with infinite range to a probabilistic setup where the value range is from -1 to 1 (or sometimes 0 to +1).
+* Inspired by the way neurons work in the brain, they either fire or not, hence a binary output resembles this property.
+* The composition of two linear function is a linear function itself. Thus several layers of linear Perceptrons (no or with linear activation function) can always be collapsed into only one layer due to the linearity of all the computations - the same cannot be done with non-linear activation functions. 
+
+Why bother with other activation functions than the step function?
+
+* The learning rule previously outlined for the Perceptron does not work for multiple layers.
+  * Specifically it only specifies the correct output for the final output layer, so how in the world should we know how to adjust the weights of Perceptrons in layers before that?
+
+
+
+
+
+
+One of the most popular activation functions.
 
 
 
