@@ -76,7 +76,7 @@ Questions:
 
 ## Perceptron algorithm
 
-My first guess was that one should define some error function to be minimized (*) and then do differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable.
+My first guess was that one should define some error function to be minimized (*) and then do differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable. Which turns out is not the main issue. It's because its derivative is zero most of the time.
 
 (*) Find the minimum / optimum of the weights that in total do the _best_ separation.
 
@@ -195,13 +195,13 @@ Why bother with other activation functions than the step function?
 
 * The learning rule previously outlined for the Perceptron does not work for multiple layers.
   * Specifically it only specifies the correct output for the final output layer, so how in the world should we know how to adjust the weights of Perceptrons in layers before that?
+* For the new learning algorithm we want to use some minimization procedure. So the activation function should be differentiable and not zero most of the time.
 
+One of the most popular activation functions is the sigmoid function (sometime also called logistic function):
 
+$\sigma(x) = 1 / (1 + exp(−x))$
 
-
-
-
-One of the most popular activation functions.
+🔗 Show [Activation Functions](https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/).
 
 
 
