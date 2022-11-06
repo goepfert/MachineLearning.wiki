@@ -167,10 +167,11 @@ For completness the network and the matrix algebra including bias look like this
 
 Which gives e.g.:
 
-$h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on.
+$h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on. With the output of the node $h_1^{o} = f(h_1)$, with $f$ being the activation function.
 
 **Notes:**
 * The input layer is also written as network nodes, but they don't have an activation function.
+* The input of the next layer is the output of the previous layer. So this happens for every layer, with it's own weights and biases.
 * If the network architecture is defined the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task. You can think of it like an n-dimensional (n: number of weights) optimization problem.
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
 * Even in this very simple example you already have a lot of pre-choices to make:
@@ -203,7 +204,6 @@ $\sigma(x) = 1 / (1 + exp(−x))$
 
 🔗 Show [Activation Functions](https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/).
 
-
-
+## Back propagation
 
 
