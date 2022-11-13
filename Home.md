@@ -1,10 +1,11 @@
 # Resources
 * [A Quick Introduction to Neural Networks](https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/)
 * [A Brief History of Neural Nets and Deep Learning](https://www.skynettoday.com/overviews/neural-net-history)
+* Old but still good, _The Scientist and Engineer's Guide to Digital Signal Processing_: [Chapter 26: Neural Networks](http://www.dspguide.com/ch26.htm)
 * Coding Train's [Session 4 of "Intelligence and Learning"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Y7MdSCaIfsxc561QI0U0Tb)
 * [Perceptron](https://en.wikipedia.org/wiki/Perceptron) in Wikipedia
 * ❤️ [3Blue1Brown Playlist on Neural Networks](https://www.3blue1brown.com/topics/neural-networks)
-* Machinelearningmastery: [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/)
+* _Machinelearningmastery_: [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/)
 
 ## Misc
 * [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
