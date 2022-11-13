@@ -204,9 +204,15 @@ Why bother with other activation functions than the step function?
 
 One of the most popular activation functions is the sigmoid function (sometime also called logistic function):
 
-$\sigma(x) = 1 / (1 + exp(−x))$
+$\sigma(x) = 1 / (1 + exp(−x))$.
 
 🔗 Show [Activation Functions](https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/).
+
+An advantage of the sigmoid is that there is a shortcut to calculating the value of its derivative:
+
+$\sigma^{'}(x) = \sigma(x) (1 - \sigma(x))$.
+
+🔗 Show [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/).
 
 ## Back propagation
 
