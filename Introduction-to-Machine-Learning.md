@@ -165,6 +165,10 @@ For completness the network and the matrix algebra including bias look like this
 
 <img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1}&space;&&space;w_{11}&space;&&space;w_{12}\\b_{2}&space;&&space;w_{21}&space;&&space;w_{22}\\b_{3}&space;&&space;w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0&space;=&space;1\\x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;\begin{pmatrix}b_{1} & w_{11}&space;&&space;w_{12}\\b_{2} & w_{21}&space;&&space;w_{22}\\b_{3} & w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_0 = 1\\x_1&space;\\x_2\end{pmatrix}&space;" />
 
+or
+
+<img src="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space;&space;\begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}&plus;\begin{pmatrix}w_{11}&space;&&space;w_{12}\\w_{21}&space;&&space;w_{22}\\w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" title="https://latex.codecogs.com/svg.image?\begin{pmatrix}h_1&space;\\h_2&space;\\h_3\end{pmatrix}=&space; \begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}+\begin{pmatrix}w_{11}&space;&&space;w_{12}\\w_{21}&space;&&space;w_{22}\\w_{31}&space;&&space;w_{32}\end{pmatrix}&space;\begin{pmatrix}x_1&space;\\x_2\end{pmatrix}&space;" />
+
 Which gives e.g.:
 
 $h_1 = b_0 + w_{11} x_1 + w_{21} x_2$ and so on. With the output of the node $h_1^{o} = f(h_1)$, with $f$ being the activation function.
