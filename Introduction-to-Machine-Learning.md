@@ -115,22 +115,22 @@ Single Perceptron example was very simple.
 * (At least for me) The learning procedure makes some sense but it's falling out of the sky.
 * It can only be successfully applied to a linear separable problem. Most interesting problems are not.
 
-| A && B    | False | True  |
-| :-----:   |:-----:| :----:|
-| **False** | F     | F     |
-| **True**  | F     | T     |
+|  A && B   | False | True  |
+| :-------: | :---: | :---: |
+| **False** |   F   |   F   |
+| **True**  |   F   |   T   |
 
-| A \|\| B    | False | True  |
-| :-----:   |:-----:| :----:|
-| **False** | F     | T     |
-| **True**  | T     | T     |
+| A \|\| B  | False | True  |
+| :-------: | :---: | :---: |
+| **False** |   F   |   T   |
+| **True**  |   T   |   T   |
 
 AND and OR operator are linear separable and can be emulated by a Perceptron. What about XOR (exclusive OR)?
 
-| A ^ B     | False | True  |
-| :-----:   |:-----:| :----:|
-| **False** | F     | T     |
-| **True**  | T     | F     |
+|   A ^ B   | False | True  |
+| :-------: | :---: | :---: |
+| **False** |   F   |   T   |
+| **True**  |   T   |   F   |
 
 False and True cannot be separated by a single line. Single Perceptron cannot even solve basic operation ... 😢
 
@@ -215,5 +215,22 @@ $\sigma^{'}(x) = \sigma(x) (1 - \sigma(x))$.
 🔗 Show [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/).
 
 ## Back propagation
+
+Assume following network with two inputs, two outouts and one hidden layer with two nodes:
+
+![backprop example](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_backprop_1.drawio.svg)
+
+With some given weights the result in one arbitrary iteration is:
+
+| Prediction | Expectation |    Error     |
+| :--------: | :---------: | :----------: |
+|   $0.7$    |    $1.0$    | $e_1 = 0.3$  |
+|   $0.4$    |     $0$     | $e_2 = -0.4$ |
+
+How does the two errors propagate backwards through the layers?
+
+$$e_{h_1} = \frac{w^{b}_{11}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{21}}{w^{b}_{21} + w^{b}_{22}} e_2$$
+
+$$e_{h_2} = \frac{w^{b}_{12}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{22}}{w^{b}_{21} + w^{b}_{22}} e_2$$
 
 
