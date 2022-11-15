@@ -13,6 +13,7 @@
 * [Voicemod](https://www.voicemod.net/), Free Real-Time Voice Changer
 * [playground.tensorflow.org](https://playground.tensorflow.org/), Tinker with a Neural Network live in the Browser 
 * [latex.codecogs.com](https://latex.codecogs.com), Equation Render for online mathematics
+* [ml4a.net](https://ml4a.net/), Machine Learning for Artists
 
 ## Misc
 * [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
