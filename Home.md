@@ -1,4 +1,6 @@
 # Resources
+
+## Machine Learning
 * [A Quick Introduction to Neural Networks](https://ujjwalkarn.me/2016/08/09/quick-intro-neural-networks/)
 * [A Brief History of Neural Nets and Deep Learning](https://www.skynettoday.com/overviews/neural-net-history)
 * Old but still good, _The Scientist and Engineer's Guide to Digital Signal Processing_: [Chapter 26: Neural Networks](https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_Ch26.pdf)
@@ -6,6 +8,10 @@
 * [Perceptron](https://en.wikipedia.org/wiki/Perceptron) in Wikipedia
 * ❤️ [3Blue1Brown Playlist on Neural Networks](https://www.3blue1brown.com/topics/neural-networks)
 * _Machinelearningmastery_: [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/)
+
+## Applications
+* [Voicemod](https://www.voicemod.net/), Free Real-Time Voice Changer
+* [https://playground.tensorflow.org/](https://playground.tensorflow.org/), Tinker with a Neural Network live in the Browser 
 
 ## Misc
 * [Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
