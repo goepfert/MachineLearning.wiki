@@ -216,21 +216,37 @@ $\sigma^{'}(x) = \sigma(x) (1 - \sigma(x))$.
 
 ## Back propagation
 
-Assume following network with two inputs, two outouts and one hidden layer with two nodes:
+Assume following network with two inputs, two outputs and one hidden layer with two nodes:
 
 ![backprop example](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_backprop_1.drawio.svg)
 
 With some given weights the result in one arbitrary iteration is:
 
-| Prediction | Expectation |    Error     |
-| :--------: | :---------: | :----------: |
-|   $0.7$    |    $1.0$    | $e_1 = 0.3$  |
-|   $0.4$    |     $0$     | $e_2 = -0.4$ |
+| Prediction | Expectation | Error (Exp-Target) |
+| :--------: | :---------: | :----------------: |
+|   $0.7$    |    $1.0$    |    $e_1 = 0.3$     |
+|   $0.4$    |     $0$     |    $e_2 = -0.4$    |
 
 How does the two errors propagate backwards through the layers?
 
 $$e_{h_1} = \frac{w^{b}_{11}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{21}}{w^{b}_{21} + w^{b}_{22}} e_2$$
 
 $$e_{h_2} = \frac{w^{b}_{12}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{22}}{w^{b}_{21} + w^{b}_{22}} e_2$$
+
+Ignoring the normalization (good old physics trick) this reduces to
+
+$$\begin{pmatrix}
+e_{h_1}\\
+e_{h_2}
+\end{pmatrix} = 
+\begin{pmatrix}
+w_{11} & w_{21} \\
+w_{21} & w_{22} \\
+\end{pmatrix} 
+\begin{pmatrix}
+e_1 \\
+e_2
+\end{pmatrix} $$
+
 
 
