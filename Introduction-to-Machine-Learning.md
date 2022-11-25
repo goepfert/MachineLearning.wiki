@@ -222,31 +222,23 @@ Assume following network with two inputs, two outputs and one hidden layer with 
 
 With some given weights the result in one arbitrary iteration is:
 
-| Prediction | Expectation | Error (Exp-Target) |
+| Output     | Target      | Error (Target - Output) |
 | :--------: | :---------: | :----------------: |
 |   $0.7$    |    $1.0$    |    $e_1 = 0.3$     |
 |   $0.4$    |     $0$     |    $e_2 = -0.4$    |
 
-How does the two errors propagate backwards through the layers?
+_Sometimes Output is also called Prediction or Actual and Target is denoted as Prediction or Ideal._
 
-$$e_{h_1} = \frac{w^{b}_{11}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{21}}{w^{b}_{21} + w^{b}_{22}} e_2$$
+But how does the two errors propagate backwards through the layers so that we can adjust the weights?
+From a mathematical view we would need to define one global function depending on all parameters (the weights) which gives a good measure of the _goodness_ of the Output or Prediction compared to the desired Output or Target. Usually one takes the Error or Loss function:
 
-$$e_{h_2} = \frac{w^{b}_{12}}{w^{b}_{11} + w^{b}_{12}} e_1 + \frac{w^{b}_{22}}{w^{b}_{21} + w^{b}_{22}} e_2$$
+$$E = \sum \frac{1}{2} (Target - Output)^{2}$$
 
-Ignoring the normalization (good old physics trick) this reduces to
 
-$$\begin{pmatrix}
-e_{h_1}\\
-e_{h_2}
-\end{pmatrix} = 
-\begin{pmatrix}
-w_{11} & w_{21} \\
-w_{21} & w_{22} \\
-\end{pmatrix} 
-\begin{pmatrix}
-e_1 \\
-e_2
-\end{pmatrix} $$
 
+
+This function spans a multidimensional space where we can search for an Extrema. 
+
+ Usually this function is the 
 
 
