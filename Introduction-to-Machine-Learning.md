@@ -249,7 +249,7 @@ With this knowledge you can program some simple toy [neural network lib](https:/
 
 ## Examples
 
-Check out the playground in [neural network])https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem or any other task.
+Check out the playground in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem or any other task.
 
 ### xor
 ![xor example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example1.PNG)
