@@ -257,7 +257,11 @@ If you run one of the examples more often, one can see e.g.:
 - Even if _converged_ the pattern between different Trainings can differ! What does this tell you?
 
 ### xor
-![xor example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example1.PNG)
+
+Example 1    |  Example 2
+:-----------:|:---------------:
+![xor example 1](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example1.PNG) | ![xor example 2](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example2.PNG)
+
 
 ### random
 ![random example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_random_example1.PNG)
