@@ -3,8 +3,8 @@ Building a Neural Network (NN) machinery in javascript that runs in the browser.
 * Probably not very efficient, but that's not the goal
 * No general lib will be created
 * Build artificial NN that is inspired by the actual biological NN
-* Get an idea what kind of applications or outcomes can be created
 * Create some demo application or examples to see it live
+* Get an idea what kind of applications or outcomes can be created
 
 # Biological Neuron
 A neuron is the primary component of the nervous system. The brain consists of billions of interconnected neurons. They are specialized for processing and transmission of cellular signals (chemical or electrical).
@@ -18,7 +18,7 @@ Basic function:
 
 An artificial neuron tries to mimic such basic function by algebra.
 
-# Artificial neuron
+# Artificial Neuron
 It's a mathematical model inspired by a biological neuron.
 
 :link: Show image from [https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc](https://towardsdatascience.com/the-concept-of-artificial-neurons-perceptrons-in-neural-networks-fab22249cbfc)
@@ -27,7 +27,7 @@ It's a mathematical model inspired by a biological neuron.
 * One or more inputs are separately weighted
 * Inputs are summed and passed through a nonlinear function to produce output
 
-One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a) introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. no equal contribution of each signal). He showed that it can actually **learn from data** and came up with a **supervised learning** algorithm.
+One way to model an artificial neuron is the so called [Perceptron](https://towardsdatascience.com/rosenblatts-perceptron-the-very-first-neural-network-37a3ec09038a) introduced by Frank Rosenblatt in 1957. It is based on previous works with some major achievements (e.g. individual instead of equal contribution of each input signal). He showed that it can actually **learn from data** and came up with a **supervised learning** algorithm.
 
 # Perceptron
 
@@ -38,14 +38,14 @@ It's a binary classifier (2 possible output values) of continuous input values.
 ## 2D Example
 
 **Step 1:**\
-Multiply all input values with corresponding weight values and then add to **calculate the weighted sum**.
+Multiply all input values with corresponding weight values and then add them to **calculate a weighted sum**.
 
 <img src="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2}&space;w_{i}x^{i}&space;=&space;w_0x^0&space;&plus;&space;w_1x^1&space;&plus;&space;w_2x^2&space;" title="https://latex.codecogs.com/svg.image?\sum_{i=0}^{2} w_{i}x^{i} = w_0x^0 + w_1x^1 + w_2x^2 " />
 
 :warning: Give remarks to $i=0$. This Bias input is always activated, i.e. $x^0 = 1$.
 
 **Step 2:**\
-Apply activation function _f_ (in case of Perceptron it's a step function $\to$ binary output)
+Apply activation function $f$ (in case of Perceptron it's a step function $\to$ binary output)
 
 <img src="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases}&space;" title="https://latex.codecogs.com/svg.image?f(\sum_{i=0}^{2}&space;w_{i}x^{i})&space;=&space;&space;\begin{cases}1&space;&&space;f(w,x)&space;>=&space;0\\-1&space;&&space;sonst\end{cases} " />
 
@@ -77,7 +77,7 @@ Questions:
 
 ## Perceptron algorithm
 
-My first guess was that one should define some error function to be minimized (*) and then do differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable. Which turns out is not the main issue. It's because its derivative is zero most of the time.
+My first guess was that one should define some error function to be minimized (*) and then differentiate this error function wrt to the weights. But this is a function of the activation function which in this case is not continuously differentiable. Which turns out is not the main issue. It's because its derivative is zero most of the time.
 
 (*) Find the minimum / optimum of the weights that in total do the _best_ separation.
 
@@ -85,7 +85,7 @@ But Rosenberg came up with an intuitive procedure for the training phase (see e.
 
 * Initialize weights (e.g. randomly between -1 and 1, or all zero)
 * Calculate Prediction or Guess (the output of a given input dataset) for each sample in training dataset.
-* Compare to Target $\to$, the KPI is $(target - prediction)$
+* Compare Prediction with Target, the _KPI_ is $(target - prediction)$
 
 **Case 1** - correct Prediction 
 * $(target - prediction) = 0$, nothing to do
@@ -99,7 +99,6 @@ Update weights $w_i \to w_i + \Delta w_i$, where
 $\Delta w_i = r (target - prediction) x^i$.
 
 $r$ is called learning rate and should be selected small enough.
-
 Repeat until there is no misclassification anymore. Btw. it can be shown that this procedure converges if the problem is linear separable.
 
 Note: Even in case 1 (prediction is correct) one can update the weights since $\Delta w_i = 0$ :smirk:
@@ -112,9 +111,9 @@ Note: Even in case 1 (prediction is correct) one can update the weights since $\
 
 Single Perceptron example was very simple. 
 
-* The output was binary, but what if I want any kind of output (e.g. float)?
+* The output was binary, but what if we want any kind of output (e.g. float)?
 * (At least for me) The learning procedure makes some sense but it's falling out of the sky.
-* It can only be successfully applied to a linear separable problem. Most interesting problems are not.
+* It can only be successfully applied to a linear separable problem! Most interesting problems are not.
 
 |  A && B   | False | True  |
 | :-------: | :---: | :---: |
@@ -133,18 +132,18 @@ AND and OR operator are linear separable and can be emulated by a Perceptron. Wh
 | **False** |   F   |   T   |
 | **True**  |   T   |   F   |
 
-False and True cannot be separated by a single line. Single Perceptron cannot even solve basic operation ... 😢
+False and True cannot be separated by a single line. A single Perceptron cannot even solve basic operation ... 😢
 
 But what about a combination like this:
 
 ![xor](https://github.com/goepfert/MachineLearning/blob/master/assets/xor.drawio.svg)
 
-A combination of multiple Perceptron can solve also non-linear separable problems! But before we need to prepare some little things.
+A combination of multiple Perceptrons should be able to solve also non-linear separable problems! Wohoo, but before we need to prepare some little things.
 
 
-## Matrix representation
+## Matrix Representation
 
-Example of a fully connected network with one hidden layer (output omitted).
+Example of a _fully connected network_ with one hidden layer (output omitted).
 
 ![neural_net_1](https://github.com/goepfert/MachineLearning/blob/master/assets/neural_net_1.drawio.svg)
 
@@ -156,9 +155,9 @@ Which gives e.g.:
 
 $h_1 = w_{11} x_1 + w_{21} x_2$ and so on.
 
-Even with activation functions, that acts e.g. on $h_1$ for being a proper output of the hidden layer, feeding forward of signals from layer to layer boils down to simple matrix multiplications. You just need to get your head around of using the right notation of indices. But if the implementation is right, you don't need to worry about it.
+Even with activation functions, that acts e.g. on $h_1$ for being a proper output of the hidden layer, **feeding forward** of signals from layer to layer boils down to simple matrix multiplications. You just need to get your head around of using the right notation of indices. But if the implementation is right, you don't need to worry about it.
 
-A bias node, one for each layer, can be easily added and in most drawings/representation omitted. They are always activated and thus there is no need that they have inputs. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it is for.
+A bias node, one for each layer, can be easily added and in most drawings/representation omitted. They are always activated and thus there is no need that they have inputs. Usually they get the index $0$ and can be directly added to the weight matrix. In most ML Libraries (I know of) you don't have do deal with bias and it's automatically included. But at least you should know about it and for what it's good for.
 
 For completness the network and the matrix algebra including bias look like this
 
@@ -176,25 +175,25 @@ $h_1 = b_1 + w_{11} x_1 + w_{21} x_2$ and so on. With the output of the node $h_
 
 **Notes:**
 * The input layer is also written as network nodes, but they don't have an activation function.
-* The input of the next layer is the output of the previous layer. So this happens for every layer, with it's own weights and biases.
+* The input of the next layer is the output of the previous layer. This happens for every layer, with it's own weights and biases.
 * If the network architecture is defined the only variables in this game (the knobs and dials) are the weights for each signal line. Training refers to findig the optimal weights for the task. You can think of it like an n-dimensional (n: number of weights) optimization problem.
 * Dealing with very small and very large numbers at once can be very difficult for a machine. Most commonly one does some sort of normalization of the inputs and sometimes also within the layers.
 * Even in this very simple example you already have a lot of pre-choices to make:
    * Number of hidden layers and number of nodes in those layer $\to$ keep it simple, but not simpler
       * e.g. input: 28 x 28 grascale image, output: 0-9, 2 hidden layers with 16 nodes each $\to$ 13002 weights (28 x 28 = 784, 748 x 16 + 16 x 16 + 16 x 10 weights, 16 + 16 + 10 biases)
-   * Kind of activation function
-   * Normalization technique
+   * The kind of the activation function
+   * The normalization technique
    * What is a good, clever or is there even an optimal way to initialize the weights?
    * Connecting all nodes or are there other techniques? E.g. every input is at first treated equally without any prior knowledge or correlation. Think about the inputs are (flattend) pixel grayscale values or bitmaps of an image.
-   * And many more to come! 😃.
+   * And many more to come! 😃
 
 
-## Activation function
+## The Activation Function
 
 Why do we need an non-linear activation function at all?
 
 * To project values with infinite range to a probabilistic setup where the value range is from -1 to 1 (or sometimes 0 to +1).
-* Inspired by the way neurons work in the brain, they either fire or not, hence a binary output resembles this property.
+  * Inspired by the way neurons work in the brain, they either fire or not, hence a binary output resembles this property.
 * The composition of two linear function is a linear function itself. Thus several layers of linear Perceptrons (no or with linear activation function) can always be collapsed into only one layer due to the linearity of all the computations - the same cannot be done with non-linear activation functions. 
 
 Why bother with other activation functions than the step function?
@@ -215,6 +214,7 @@ $\sigma^{'}(x) = \sigma(x) (1 - \sigma(x))$.
 
 🔗 Show [A Gentle Introduction To Sigmoid Function](https://machinelearningmastery.com/a-gentle-introduction-to-sigmoid-function/).
 
+
 ## Back propagation
 
 Assume following network with two inputs, two outputs and one hidden layer with two nodes:
@@ -228,25 +228,29 @@ With some given weights the result in one arbitrary iteration is:
 |   $0.7$    |    $1.0$    |    $e_1 = 0.3$     |
 |   $0.4$    |     $0$     |    $e_2 = -0.4$    |
 
-_Sometimes Output is also called Prediction or Actual and Target is denoted as Prediction or Ideal._
+_Note_: Sometimes Output is also called Prediction or Actual and Target is denoted as Prediction, Goal or Ideal.
 
-But how does the two errors propagate backwards through the layers so that we can adjust the weights? E.g. $e_{1}$ is influenced by the output of $h_1$ and $h_2$.
-From a mathematical view we would need to define one global function depending on all parameters (the weights) which gives a good measure of the _goodness_ of the Output or Prediction compared to the desired Output or Target. Usually one takes the Error or Loss function:
+But how does the two errors propagate backwards through the layers so that we can adjust the weights? E.g. $e_{1}$ is influenced by the output of $h_1$ and $h_2$. Compare to feeding forward of one input signal, the error of one output channel propagates back in a similar manner.
+
+From a mathematical point of view we would need to define one global function depending on all parameters (the weights) which gives a good measure of the _goodness_ of the Output or Prediction compared to the desired output or Target. Usually one takes the Error or Loss function, defined by:
 
 $$E = \sum \frac{1}{2} (Target - Output)^{2}$$
 
-This is an analytic function, i.e. you can write it down and it's just algebra! Admittedly complicated for many layers, but matrix algebra can help to write it more compact. This Error function spans a multidimensional space where we can now search for an Extrema - the hunt for the global Minimum. 
+_Note_: $1/2$ cancels out when taking the outer derivative.
+
+This is an analytic function, i.e. you can write it down and it's just algebra! Admittedly complicated for many layers, but matrix algebra can help to write it in a more compact and comprehensible way. This Error function spans a multidimensional space where we can now search for an Extrema - Raiders of the global Minimum. 🥇
 
 This can is done by:
 1. Check where you are on that surface by just feed forward the signal with the current weights and calculate the Error function.
-2. Obtain the direction of the steepest path on that surface for that given point. This is done by calculation the partial derivatives of all variables (the weights). This process involves some matrix computations, chain rules for taking derivatives and knowing the derivative of the activation function. Here it comes in handy that the sigmoid is pretty easy to derive. For more details see e.g. [A step by step back propagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/).
+2. Obtain the direction of the steepest path on that surface for that given point. This is done by calculation the partial derivatives of all variables (the weights). This process is called [gradient descent](https://www.ibm.com/cloud/learn/gradient-descent) and involves some matrix computations, chain rules for taking derivatives and knowing the derivative of the activation function. Here it comes in handy that the sigmoid is pretty easy to derive. For more details see e.g. [A step by step back propagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/). The gradient can be interpreted as the slope of a tangent (hyperplane) on a given point.
 3. Go one small step (learning rate) into the opposite direction by adjusting the weights. Go back to number one and repeat until you are happy with the Error function.
 
 So you know how to change the weights to improve the Loss/Error function but you don't know exactly how much. To not overshoot just go a little step and check where you are. But if you do too tiny steps, it will be a looong walk in the hills. This is ugly but this is the usual procedure. Tweaking the learning rate is part of the natural intelligence between chair and desk.
 
 By the way this is the same concept if you would perform a linear fit to some data points. Smartass comment: In this case you can calculate the direction and the step width in one iteration/calculation, no need for a learning rate. If I would be really smart I would show you why this is not possible here (otherwise you would speed up the training process and make history 😉)
 
-With this knowledge we are now ready to program some simple toy [neural network lib](https://github.com/goepfert/MachineLearning/tree/master/neural_network/lib). Currently the NN can only handle one hidden layer (but any amount of hidden nodes). But for the demonstration purpose of showing the basic principles this is totally OK.
+With this knowledge we are now ready to program a simple toy [neural network lib](https://github.com/goepfert/MachineLearning/tree/master/neural_network/lib). Currently this NN can only handle one hidden layer (but any amount of hidden nodes). But for demonstration purpose and for showing the basic principles this is totally OK.
+
 
 ## Examples
 
@@ -274,7 +278,8 @@ Example 1    |  Example 2
 - supervised learning
 - simple algebra, nothing hidden or spooky nor intelligent
 - some words about training, validation and test samples
-- batches
+- Types of Gradient Descent (batches, stochastic, mini batch)
+- Epochs
 - don't write your own NN for production
 
 
