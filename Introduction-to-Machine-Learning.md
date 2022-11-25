@@ -4,6 +4,7 @@ Building a Neural Network (NN) machinery in javascript that runs in the browser.
 * No general lib will be created
 * Build artificial NN that is inspired by the actual biological NN
 * Get an idea what kind of applications or outcomes can be created
+* Create some demo application or examples to see it live
 
 # Biological Neuron
 A neuron is the primary component of the nervous system. The brain consists of billions of interconnected neurons. They are specialized for processing and transmission of cellular signals (chemical or electrical).
@@ -245,11 +246,11 @@ So you know how to change the weights to improve the Loss/Error function but you
 
 By the way this is the same concept if you would perform a linear fit to some data points. Smartass comment: In this case you can calculate the direction and the step width in one iteration/calculation, no need for a learning rate. If I would be really smart I would show you why this is not possible here (otherwise you would speed up the training process and make history 😉)
 
-With this knowledge you can program some simple toy [neural network lib](https://github.com/goepfert/MachineLearning/tree/master/neural_network/lib).
+With this knowledge we are now ready to program some simple toy [neural network lib](https://github.com/goepfert/MachineLearning/tree/master/neural_network/lib). Currently the NN can only handle one hidden layer (but any amount of hidden nodes). But for the demonstration purpose of showing the basic principles this is totally OK.
 
 ## Examples
 
-Check out the playground in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem or any other task.
+Check out the playground in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem and some other tasks.
 
 If you run one of the examples more often, one can see e.g.:
 - The network can be stuck
@@ -261,7 +262,6 @@ If you run one of the examples more often, one can see e.g.:
 Example 1    |  Example 2
 :-----------:|:---------------:
 ![xor example 1](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example1.PNG) | ![xor example 2](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example2.PNG)
-
 
 ### random
 ![random example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_random_example1.PNG)
@@ -275,7 +275,7 @@ Example 1    |  Example 2
 - simple algebra, nothing hidden or spooky nor intelligent
 - some words about training, validation and test samples
 - batches
-- don't write your own nn for production
+- don't write your own NN for production
 
 
 
