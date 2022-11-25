@@ -229,16 +229,20 @@ With some given weights the result in one arbitrary iteration is:
 
 _Sometimes Output is also called Prediction or Actual and Target is denoted as Prediction or Ideal._
 
-But how does the two errors propagate backwards through the layers so that we can adjust the weights?
+But how does the two errors propagate backwards through the layers so that we can adjust the weights? E.g. $e_{1}$ is influenced by the output of $h_1$ and $h_2$.
 From a mathematical view we would need to define one global function depending on all parameters (the weights) which gives a good measure of the _goodness_ of the Output or Prediction compared to the desired Output or Target. Usually one takes the Error or Loss function:
 
 $$E = \sum \frac{1}{2} (Target - Output)^{2}$$
 
+This is an analytic function, i.e. you can write it down and it's just algebra! Admittedly complicated for many layers, but matrix algebra can help to write it more compact. This Error function spans a multidimensional space where we can now search for an Extrema - the hunt for the global Minimum. 
 
+This can is done by:
+1. Check where you are on that surface by just feed forward the signal with the current weights.
+2. Obtain the direction of the steepest path on that surface for that given point. This is done by calculation the partial derivatives of all variables (the weights). For more details see e.g. [A step by step backpropagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/).
+3. Go one small step (learning rate) into the opposite direction by adjusting the weights. Go back to number one.
 
+So you know how to change the weights to improve the Loss/Error function but you don't know how much. To not overshoot just go a little step and check where you are. But if you do too tiny steps, it will be a looong walk in the hills. This is ugly but this is the usual procedure.
 
-This function spans a multidimensional space where we can search for an Extrema. 
-
- Usually this function is the 
+By the way this is the same concept if you would perform a linear fit to some data points. Smartass comment: In this case you can calculate the direction and the step width in one iteration/calculation, no need for a learning rate. If I would be really smart I would show you why this is not possible here (otherwise you would speed up the training process and make history 😉)
 
 
