@@ -237,11 +237,11 @@ $$E = \sum \frac{1}{2} (Target - Output)^{2}$$
 This is an analytic function, i.e. you can write it down and it's just algebra! Admittedly complicated for many layers, but matrix algebra can help to write it more compact. This Error function spans a multidimensional space where we can now search for an Extrema - the hunt for the global Minimum. 
 
 This can is done by:
-1. Check where you are on that surface by just feed forward the signal with the current weights.
-2. Obtain the direction of the steepest path on that surface for that given point. This is done by calculation the partial derivatives of all variables (the weights). For more details see e.g. [A step by step back propagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/).
-3. Go one small step (learning rate) into the opposite direction by adjusting the weights. Go back to number one.
+1. Check where you are on that surface by just feed forward the signal with the current weights and calculate the Error function.
+2. Obtain the direction of the steepest path on that surface for that given point. This is done by calculation the partial derivatives of all variables (the weights). This process involves some matrix computations, chain rules for taking derivatives and knowing the derivative of the activation function. Here it comes in handy that the sigmoid is pretty easy to derive. For more details see e.g. [A step by step back propagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/).
+3. Go one small step (learning rate) into the opposite direction by adjusting the weights. Go back to number one and repeat until you are happy with the Error function.
 
-So you know how to change the weights to improve the Loss/Error function but you don't know how much. To not overshoot just go a little step and check where you are. But if you do too tiny steps, it will be a looong walk in the hills. This is ugly but this is the usual procedure.
+So you know how to change the weights to improve the Loss/Error function but you don't know exactly how much. To not overshoot just go a little step and check where you are. But if you do too tiny steps, it will be a looong walk in the hills. This is ugly but this is the usual procedure. Tweaking the learning rate is part of the natural intelligence between chair and desk.
 
 By the way this is the same concept if you would perform a linear fit to some data points. Smartass comment: In this case you can calculate the direction and the step width in one iteration/calculation, no need for a learning rate. If I would be really smart I would show you why this is not possible here (otherwise you would speed up the training process and make history 😉)
 
@@ -250,6 +250,11 @@ With this knowledge you can program some simple toy [neural network lib](https:/
 ## Examples
 
 Check out the playground in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem or any other task.
+
+If you run one of the examples more often, one can see e.g.:
+- The network can be stuck
+- Sometimes it learns faster or slower than before
+- Even if _converged_ the pattern between different Trainings can differ! What does this tell you?
 
 ### xor
 ![xor example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_xor_example1.PNG)
@@ -260,7 +265,13 @@ Check out the playground in [neural network](https://github.com/goepfert/Machine
 ### spiral
 ![spiral example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_spiral_example1.PNG)
 
+# Summary and Outlook
 
+- supervised learning
+- simple algebra, nothing hidden or spooky nor intelligent
+- some words about training, validation and test samples
+- batches
+- don't write your own nn for production
 
 
 
