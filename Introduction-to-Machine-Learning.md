@@ -1,4 +1,4 @@
-# Goal
+[Training, Validation and Test](https://towardsdatascience.com/train-validation-and-test-sets-72cb40cba9e7)# Goal
 Building a Neural Network (NN) machinery in javascript that runs in the browser.
 * Probably not very efficient, but that's not the goal
 * No general lib will be created
@@ -281,12 +281,31 @@ See readme here: [Doodle example](https://github.com/goepfert/MachineLearning/tr
 
 # Summary and Outlook
 
-- supervised learning
-- simple algebra, nothing hidden or spooky nor intelligent
-- some words about training, validation and test samples
-- Types of Gradient Descent (batches, stochastic, mini batch)
-- Epochs
-- don't write your own NN for production
+We have written our own simple neural network inspired by nature and showed its performance in a couple of examples. As stated multiple times it's just algebra, nothing is hidden, unknown or spooky nor intelligent.
 
+## Learning process
 
+Divide Dataset into [Training, Validation and Test](https://towardsdatascience.com/train-validation-and-test-sets-72cb40cba9e7)!
 
+Must be set / watched by the user:
+- Network topology
+- Learning rate (But I heard that there are self adjusting learning rates ... mhh)
+- Termination criteria, i.e. after how many training cycles are you happy ([Epoch in Neural Networks](https://www.baeldung.com/cs/epoch-neural-networks))
+- [Configure batch size](https://machinelearningmastery.com/gentle-introduction-mini-batch-gradient-descent-configure-batch-size/)
+
+## Caveats
+- [Overfitting](https://en.wikipedia.org/wiki/Overfitting) vs. Generalization
+- Biased datasets (danger of discrimination!)
+
+## Types of networks 
+
+[Supervised, Unsupervised, Semi-Supervised and Reinforcement learning methods](https://towardsdatascience.com/what-is-machine-learning-a-short-note-on-supervised-unsupervised-semi-supervised-and-aed1573ae9bb)
+
+## Types of layers
+
+TODO: Softmax, Dropout, CNN, RNN, LSTM, GAN etc.
+maybe later, after CNN
+
+Other topics
+- transfer learning
+- knn
