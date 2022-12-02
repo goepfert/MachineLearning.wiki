@@ -254,7 +254,7 @@ With this knowledge we are now ready to program a simple toy [neural network lib
 
 ## Examples
 
-Check out the playground in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) to see this network in action with different examples. E.g. solving the above mentioned XOR problem and some other tasks.
+Check out the [playground](https://github.com/goepfert/MachineLearning/tree/master/neural_network/examples/playground) in [neural network](https://github.com/goepfert/MachineLearning/tree/master/neural_network) example section to see this network in action. You can choose between different tasks, e.g. solving the above mentioned XOR problem.
 
 If you run one of the examples more often, one can see e.g.:
 - The network can be stuck
