@@ -273,6 +273,12 @@ Example 1    |  Example 2
 ### spiral
 ![spiral example](https://github.com/goepfert/MachineLearning/blob/master/assets/nn_spiral_example1.PNG)
 
+## Doodle Classifier
+
+See readme here: [Doodle example](https://github.com/goepfert/MachineLearning/tree/master/neural_network/examples/doodle)
+
+![Doodle_Butterly_example_1.PNG](https://github.com/goepfert/MachineLearning/blob/master/assets/Doodle_Butterly_example_1.PNG)
+
 # Summary and Outlook
 
 - supervised learning
