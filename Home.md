@@ -28,7 +28,7 @@ Welcome to the MachineLearning wiki!
 - Mel Filter
 - Application of ML on Audio Data
 
-## Audio Examples
+## Audio Examples, Demos
 - Typical workflow
 - Data taking and labeling
 - Data augmentation
