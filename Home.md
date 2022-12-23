@@ -20,11 +20,9 @@ Welcome to the MachineLearning wiki!
 - Types Learning Strategies
 - Types of Networks, Architectures and Layers
 - Transfer Learning
-- ...
-
-## Genetic Algorithm
-- General Idea and application to ML
-- Example: Flappy Bird
+- Genetic Algorithm
+  - General Idea and application to ML
+  - Example: Flappy Bird
 
 ## Digital Signal Processing
 - Windowing
