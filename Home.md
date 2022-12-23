@@ -10,15 +10,19 @@ Welcome to the MachineLearning wiki!
 
 ## Convolutional Neural Network
 - Motivation and mechanism
-- Types of layers (pooling, softmax)
-- Other types of networks and architectures
-  - RNN, GAN, KNN, Auto Encoder etc.
+- Filters, pooling and softmax
 
 ## Introduction into Tensorflow
 - Tensors and operations, models and layer etc.
 - Example: doodle classifier with CNN
 
-## Genectic Algorithm
+## Advanced Topics
+- Types Learning Strategies
+- Types of Networks, Architectures and Layers
+- Transfer Learning
+- ...
+
+## Genetic Algorithm
 - General Idea and application to ML
 - Example: Flappy Bird
 
