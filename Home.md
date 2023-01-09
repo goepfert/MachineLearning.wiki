@@ -18,7 +18,9 @@ Welcome to the MachineLearning wiki!
 
 ## Advanced Topics
 - Types Learning Strategies
+  - Supervised, Unsupervised, Reinforced Learning
 - Types of Networks, Architectures and Layers
+  - Autoencoder, RNN, GAN etc.
 - Transfer Learning
 - Genetic Algorithm
   - General Idea and application to ML
