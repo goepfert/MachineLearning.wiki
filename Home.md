@@ -1,6 +1,6 @@
-Welcome to the MachineLearning wiki!
+Welcome to the Machine Learning wiki!
 
-# Learning Schedule
+# Schedule
 
 ## Motivation and Introduction
 - Perceptron, e.g. Linear Classifier
