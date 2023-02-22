@@ -4,8 +4,8 @@ Welcome to the Machine Learning wiki!
 
 ## Motivation and Introduction
 - Perceptron, e.g. Linear Classifier; Day 1️⃣ 02.02.2023
-- Multi Layer Perceptron
-- Feed Forward, Activation Function and Back Propagation
+- Multi Layer Perceptron, Day 2️⃣ 09.02.2023
+- Feed Forward, Activation Function and Back Propagation, Day 2️⃣ 09.02.2023
 - Examples: XOR problem, doodle classifier
 
 ## Convolutional Neural Network
