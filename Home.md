@@ -9,8 +9,8 @@ Welcome to the Machine Learning wiki!
 - Examples: XOR problem, doodle classifier, Day 3️⃣ 23.02.2023, Recap Day 4️⃣ 09.03.2023
 
 ## Convolutional Neural Network
-- Motivation and mechanism
-- Filters, pooling and softmax
+- Motivation and mechanism, Day 5️⃣ 14.03.2023
+- Filters, pooling and softmax, Day 5️⃣ 14.03.2023
 
 ## Introduction into Tensorflow
 - Tensors and operations, models and layer etc.
