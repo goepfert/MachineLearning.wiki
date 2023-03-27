@@ -10,7 +10,7 @@ Welcome to the Machine Learning wiki!
 
 ## Convolutional Neural Network
 - Motivation, Convolution and Application to Images Day 5️⃣ 14.03.2023
-- CNN Architecture, Day 5️⃣ 14.03.2023
+- CNN Architecture, Day 6️⃣ 23.03.2023
 
 ## Introduction into Tensorflow
 - Tensors and operations, models and layer etc.
