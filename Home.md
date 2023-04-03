@@ -13,7 +13,7 @@ Welcome to the Machine Learning wiki!
 - CNN Architecture, Day 6️⃣ 23.03.2023
 
 ## Introduction into Tensorflow
-- Tensors and operations, models and layer etc.
+- Tensors and operations, models and layer etc., Day 7️⃣ 30.03.2023
 - Example: doodle classifier with CNN
 
 ## Advanced Topics
