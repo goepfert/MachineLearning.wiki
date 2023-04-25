@@ -14,7 +14,7 @@ Welcome to the Machine Learning wiki!
 
 ## Introduction into Tensorflow
 - Tensors and operations, models and layer etc., Day 7️⃣ 30.03.2023, 8️⃣ 17.04.2023
-- Example: doodle classifier with CNN
+- Example: doodle classifier with CNN, Day 9️⃣ 21.04.2023
 
 ## Advanced Topics
 - Types Learning Strategies
