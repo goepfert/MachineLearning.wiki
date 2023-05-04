@@ -18,7 +18,10 @@ Welcome to the Machine Learning wiki!
 
 ## Advanced Topics
 - Types Learning Strategies
-  - Supervised, Unsupervised, Reinforced Learning
+  - Supervised, Unsupervised and
+  - Reinforced Learning
+    - Traditional Q-value approach, Day 🔟 27.04.2023
+    - Deep Q-Networks, Day 11, 04.05.2023
 - Types of Networks, Architectures and Layers
   - Autoencoder, RNN, GAN etc.
 - Transfer Learning
