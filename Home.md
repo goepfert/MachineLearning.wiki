@@ -23,7 +23,8 @@ Welcome to the Machine Learning wiki!
     - Traditional Q-value approach, Day 🔟 27.04.2023
     - Deep Q-Networks, Day 11, 04.05.2023
 - Types of Networks, Architectures and Layers
-  - Autoencoder, RNN, GAN etc.
+  - Autoencoder, Day 11, 04.05.2023
+  - RNN, GAN etc.
 - Transfer Learning
 - Genetic Algorithm
   - General Idea and application to ML
