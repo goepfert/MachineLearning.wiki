@@ -21,9 +21,9 @@ Welcome to the Machine Learning wiki!
   - Supervised, Unsupervised and
   - Reinforced Learning
     - Traditional Q-value approach, Day 🔟 27.04.2023
-    - Deep Q-Networks, Day 11, 04.05.2023
+    - Deep Q-Networks, Day 1️⃣ 1️⃣ , 04.05.2023
 - Types of Networks, Architectures and Layers
-  - Autoencoder, Day 11, 04.05.2023
+  - Autoencoder, Day 1️⃣ 2️⃣ , 04.05.2023
   - RNN, GAN etc.
 - Transfer Learning
 - Genetic Algorithm
