@@ -23,16 +23,16 @@ Welcome to the Machine Learning wiki!
     - Traditional Q-value approach, Day 🔟 27.04.2023
     - Deep Q-Networks, Day 1️⃣ 1️⃣ , 04.05.2023
 - Types of Networks, Architectures and Layers
-  - Autoencoder, Day 1️⃣ 2️⃣ , 04.05.2023
+  - Autoencoder, Day 1️⃣ 2️⃣ , 25.05.2023
   - RNN, GAN etc.
 - Transfer Learning
-- Genetic Algorithm
+- Genetic Algorithm, Day 1️⃣ 3️⃣, 01.06.2023
   - General Idea and application to ML
   - Example: Flappy Bird
 
 ## Digital Signal Processing
-- Windowing
-- FFT, Spectograms
+- Common Understanding
+- FFT, Windowing, Spectograms
 - Mel Filter
 - Application of ML on Audio Data
 
