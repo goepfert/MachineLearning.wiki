@@ -32,7 +32,7 @@ Welcome to the Machine Learning wiki!
 
 ## Digital Signal Processing
 - Common Understanding
-- FFT, Windowing, Spectograms
+- FFT, Windowing, Spectograms, Day 1️⃣ 4️⃣ , 08.06.2023
 - Mel Filter
 - Application of ML on Audio Data
 
