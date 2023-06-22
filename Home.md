@@ -33,12 +33,12 @@ Welcome to the Machine Learning wiki!
 ## Digital Signal Processing
 - Common Understanding
 - FFT, Windowing, Spectograms, Day 1️⃣ 4️⃣ , 08.06.2023
-- Mel Filter
+- Mel Filter, 1️⃣ 5️⃣ , 15.06.2023
 - Application of ML on Audio Data
 
 ## Audio Examples, Demos
 - Typical workflow
 - Data taking and labeling
 - Data augmentation
-- Live Wake Up Word detection
+- Live Wake Up Word detection, 1️⃣ 6️⃣ 22.06.2023
 - Noise reduction
